@@ -1,6 +1,6 @@
 {
   "name": "@rabbitai-lab/agent-browser-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "MCP server for agent-browser CLI - fast browser automation for AI agents",
   "type": "module",
   "main": "dist/index.js",
