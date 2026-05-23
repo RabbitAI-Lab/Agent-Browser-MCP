@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "agent-browser": {
+      "url": "http://localhost:12347/mcp"
+    }
+  }
+}

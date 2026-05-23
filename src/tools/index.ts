@@ -1,0 +1,45 @@
+import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
+import { CliExecutor } from '../executor.js';
+import { registerNavigationTools } from './navigation.js';
+import { registerInteractionTools } from './interaction.js';
+import { registerQueryTools } from './query.js';
+import { registerVisualTools } from './visual.js';
+import { registerMouseTools } from './mouse.js';
+import { registerKeyboardTools } from './keyboard.js';
+import { registerBrowserSettingsTools } from './browser-settings.js';
+import { registerNetworkTools } from './network.js';
+import { registerStorageTools } from './storage.js';
+import { registerTabTools } from './tabs.js';
+import { registerDebugTools } from './debug.js';
+import { registerAuthTools } from './auth.js';
+import { registerBatchTools } from './batch.js';
+import { registerSessionTools } from './sessions.js';
+import { registerDialogTools } from './dialog.js';
+import { registerConfirmationTools } from './confirmation.js';
+import { registerStateTools } from './state.js';
+import { registerDashboardTools } from './dashboard.js';
+import { registerReactTools } from './react.js';
+import { registerMiscTools } from './misc.js';
+
+export function registerAllTools(server: McpServer, executor: CliExecutor): void {
+  registerNavigationTools(server, executor);
+  registerInteractionTools(server, executor);
+  registerQueryTools(server, executor);
+  registerVisualTools(server, executor);
+  registerMouseTools(server, executor);
+  registerKeyboardTools(server, executor);
+  registerBrowserSettingsTools(server, executor);
+  registerNetworkTools(server, executor);
+  registerStorageTools(server, executor);
+  registerTabTools(server, executor);
+  registerDebugTools(server, executor);
+  registerAuthTools(server, executor);
+  registerBatchTools(server, executor);
+  registerSessionTools(server, executor);
+  registerDialogTools(server, executor);
+  registerConfirmationTools(server, executor);
+  registerStateTools(server, executor);
+  registerDashboardTools(server, executor);
+  registerReactTools(server, executor);
+  registerMiscTools(server, executor);
+}

@@ -1,0 +1,40 @@
+{
+  "name": "@rabbitai-lab/agent-browser-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for agent-browser CLI - fast browser automation for AI agents",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "agent-browser-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "setup": "npm run build && npm link",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test": "npm run test:unit",
+    "test:unit": "vitest run --project unit",
+    "test:e2e": "vitest run --project e2e",
+    "test:watch": "vitest --project unit",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm run build && npm run test:unit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "Apache-2.0"
+}
