@@ -7,7 +7,7 @@ This package exposes **100 tools** across 18 categories, enabling any MCP-compat
 ## Requirements
 
 - **Node.js** >= 20.0.0
-- **agent-browser** CLI installed and available in `$PATH`
+- **agent-browser** 0.26.0（其余版本未做测试）
 
 Install agent-browser:
 
